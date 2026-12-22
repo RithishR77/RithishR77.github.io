@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rithish R — Portfolio | Computer Science &amp; Engineering Student</title>
+  <meta name="description" content="Personal portfolio of Rithish R, First-Year B.E. Computer Science and Engineering student at KPR Institute of Engineering and Technology, Coimbatore. Projects, certifications, achievements, and contact." />
+  <meta property="og:title" content="Rithish R — Portfolio" />
+  <meta property="og:description" content="Projects, AWS &amp; MATLAB certifications, First Prize Project Expo winner, and technical skills." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rithishr77.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230ea5e9'/%3E%3Cstop offset='100%25' stop-color='%232563eb'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='white'%3ERR%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient background -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ==================== HEADER / NAVBAR ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Rithish R home">
+        <span class="brand-monogram">RR</span>
+        <span class="brand-text">Rithish <span>R</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="btn btn-outline btn-sm nav-resume-btn" type="button" data-open-resume>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>Resume</span>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.E. CSE '30 · KPR Institute of Engineering &amp; Technology</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Rithish R</span>
+          </h1>
+          <p class="hero-role">First-Year B.E. Computer Science and Engineering Student</p>
+          <p class="hero-desc">
+            Passionate about programming, problem solving, and building practical solutions that combine software engineering with real-world impact. Currently exploring C++, Python, cloud fundamentals, MATLAB, and interactive web development.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#certifications" class="btn btn-secondary">
+              <span>View Certifications</span>
+            </a>
+            <button type="button" class="btn btn-ghost" data-open-resume>
+              <span>View Resume</span>
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <a href="mailto:26CS297@kpriet.ac.in" class="social-chip" aria-label="Email Rithish R">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>26CS297@kpriet.ac.in</span>
+            </a>
+            <a href="https://github.com/RithishR77" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/rithish-r-7a178442b" target="_blank" rel="noopener noreferrer" class="social-chip" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <span class="social-chip social-chip-static">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Coimbatore, India</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Profile Card -->
+        <aside class="hero-card glass-card reveal" aria-label="Profile overview">
+          <div class="hero-card-top">
+            <div class="avatar-ring">
+              <div class="avatar-inner">RR</div>
+            </div>
+            <div class="hero-card-meta">
+              <h2>Rithish R</h2>
+              <p>Computer Science &amp; Engineering</p>
+              <span class="badge-award">🏆 1st Prize · Project Expo</span>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-tile">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Featured Projects</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num">1st</span>
+              <span class="stat-label">Project Expo Prize</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num">2030</span>
+              <span class="stat-label">Expected Graduation</span>
+            </div>
+          </div>
+
+          <div class="focus-bar">
+            <span class="focus-label">Core Focus</span>
+            <div class="focus-tags">
+              <span>C++</span>
+              <span>Python</span>
+              <span>Web Dev</span>
+              <span>AWS Basics</span>
+              <span>MATLAB</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 · Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Turning curiosity into dependable code, sustainable ideas, and continuous learning.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-main reveal">
+            <p class="about-lead">
+              Motivated first-year <strong>Computer Science and Engineering</strong> student at <strong>KPR Institute of Engineering and Technology, Coimbatore</strong> with a strong interest in programming, problem solving, and building innovative solutions.
+            </p>
+            <p class="about-body">
+              Eager to learn, grow, and contribute to real-world projects while sharpening my technical, communication, and teamwork skills. Whether developing an adaptive STEM learning web app or winning First Prize for an eco-friendly biodegradable plastic alternative, I enjoy tackling challenges with structured thinking and creativity.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="hi-icon blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Software Foundations</strong>
+                  <span>Building strong problem-solving habits in C++, Python, and frontend web technologies.</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="hi-icon teal">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Verified Upskilling</strong>
+                  <span>Completed AWS Cloud Practitioner Essentials and MathWorks MATLAB Onramp certifications.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side reveal">
+            <div class="glass-card mini-card">
+              <h3 class="mini-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                Core Strengths
+              </h3>
+              <ul class="pill-list">
+                <li>Problem Solving</li>
+                <li>Teamwork</li>
+                <li>Communication</li>
+                <li>Fast Learner</li>
+              </ul>
+            </div>
+
+            <div class="glass-card mini-card">
+              <h3 class="mini-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                Languages Spoken
+              </h3>
+              <div class="lang-list">
+                <div class="lang-row">
+                  <span>Tamil</span>
+                  <span class="lang-badge">Native</span>
+                </div>
+                <div class="lang-row">
+                  <span>English</span>
+                  <span class="lang-badge">Proficient</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-kicker">02 · Featured Work</span>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Hands-on software and award-winning engineering projects.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All (2)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web &amp; AI</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="sustainability">Sustainability</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: LearnLoop -->
+          <article class="project-card glass-card reveal" data-category="web">
+            <div class="project-visual visual-learnloop">
+              <span class="project-badge badge-live">
+                <span class="dot-live" aria-hidden="true"></span>
+                Interactive Live Demo
+              </span>
+              <div class="mockup-window" aria-hidden="true">
+                <div class="mockup-bar">
+                  <span></span><span></span><span></span>
+                  <div class="mockup-url">learnloop.app/dashboard</div>
+                </div>
+                <div class="mockup-body">
+                  <div class="mockup-head">
+                    <strong>LearnLoop AI</strong>
+                    <span class="mockup-pill">Adaptive Mode</span>
+                  </div>
+                  <div class="mockup-tracks">
+                    <div class="track-row">
+                      <span>Mathematics</span>
+                      <div class="track-bar"><i style="width: 82%"></i></div>
+                    </div>
+                    <div class="track-row">
+                      <span>Science</span>
+                      <div class="track-bar"><i style="width: 68%"></i></div>
+                    </div>
+                    <div class="track-row">
+                      <span>Computer Science</span>
+                      <div class="track-bar"><i style="width: 90%"></i></div>
+                    </div>
+                  </div>
+                  <div class="mockup-chips">
+                    <span>Easy → Hard</span>
+                    <span>81 Questions</span>
+                    <span>LoopAI Tutor</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="meta-cat">Web Application · AI</span>
+                <span class="meta-year">2026</span>
+              </div>
+              <h3 class="project-title">LearnLoop — AI-Powered Adaptive Learning Platform</h3>
+              <p class="project-desc">
+                A zero-backend adaptive learning web platform that dynamically adjusts lesson depth, quiz difficulty (Easy, Medium, Hard), and context-aware LoopAI Tutor hints in real time across Math, Science, and Computer Science.
+              </p>
+
+              <div class="tag-row">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Adaptive Logic</span>
+                <span>LocalStorage</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="demos/learnloop/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Launch Live Demo</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-outline btn-sm" data-open-project="learnloop">
+                  <span>Project Details</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Biodegradable Plastic from Starch -->
+          <article class="project-card glass-card reveal" data-category="sustainability">
+            <div class="project-visual visual-bioplastic">
+              <span class="project-badge badge-gold">
+                🏆 First Prize Winner
+              </span>
+              <div class="bio-artwork" aria-hidden="true">
+                <div class="bio-ring ring-outer"></div>
+                <div class="bio-ring ring-inner"></div>
+                <div class="bio-core">
+                  <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 52C12 30 28 12 52 12c0 24-18 40-40 40z"></path>
+                    <path d="M12 52L36 28"></path>
+                    <path d="M24 40v-10M34 30h10"></path>
+                  </svg>
+                </div>
+                <div class="bio-caption">Natural Polymer Film · Eco Alternative</div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="meta-cat cat-emerald">Sustainability · Research</span>
+                <span class="meta-year">KPRIET Expo</span>
+              </div>
+              <h3 class="project-title">Biodegradable Plastic from Starch</h3>
+              <p class="project-desc">
+                Developed a biodegradable plastic film using starch as the main natural polymer. Explored starch extraction, blending with a suitable plasticizer, and forming a durable biodegradable sheet to replace conventional plastics.
+              </p>
+
+              <div class="tag-row">
+                <span>Natural Polymers</span>
+                <span>Sustainability</span>
+                <span>Eco-Innovation</span>
+                <span>Waste Management</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm btn-emerald" data-open-project="bioplastic">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS SECTION ==================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 · Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Verified course completion certificates — click preview to inspect the original PDF directly.</p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Cert 1: AWS Cloud Practitioner Essentials -->
+          <article class="cert-card glass-card reveal">
+            <div class="cert-accent aws-accent" aria-hidden="true"></div>
+            <div class="cert-top">
+              <div class="issuer-badge aws-badge">
+                <span>AWS</span>
+              </div>
+              <span class="verified-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                Verified PDF
+              </span>
+            </div>
+
+            <div class="cert-body">
+              <span class="cert-issuer">AWS Training &amp; Certification</span>
+              <h3 class="cert-title">AWS Cloud Practitioner Essentials</h3>
+              <p class="cert-desc">
+                Foundational understanding of AWS Cloud concepts, core compute/storage/networking services, security, architecture, and cloud pricing models.
+              </p>
+
+              <div class="cert-meta-row">
+                <div>
+                  <span class="cm-label">Awarded To</span>
+                  <span class="cm-val">Rithish R</span>
+                </div>
+                <div>
+                  <span class="cm-label">Completed</span>
+                  <span class="cm-val">December 20, 2026</span>
+                </div>
+              </div>
+
+              <div class="tag-row">
+                <span>Cloud Computing</span>
+                <span>AWS Core Services</span>
+                <span>Security</span>
+                <span>Pricing</span>
+              </div>
+            </div>
+
+            <div class="cert-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-cert="aws">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <span>Preview Certificate</span>
+              </button>
+              <a href="certificates/aws-cloud-practitioner-essentials.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <span>Open PDF</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Cert 2: MATLAB Onramp -->
+          <article class="cert-card glass-card reveal">
+            <div class="cert-accent matlab-accent" aria-hidden="true"></div>
+            <div class="cert-top">
+              <div class="issuer-badge matlab-badge">
+                <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <path d="M3 20c5-1 8-12 13-12 3 0 5 6 9 10-4-1-7 4-11 4-4 0-6-3-11-2z" fill="currentColor" opacity="0.9"></path>
+                </svg>
+              </div>
+              <span class="verified-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                100% Completed
+              </span>
+            </div>
+
+            <div class="cert-body">
+              <span class="cert-issuer">MathWorks Training Services</span>
+              <h3 class="cert-title">MATLAB Onramp</h3>
+              <p class="cert-desc">
+                Self-paced hands-on course covering MATLAB fundamentals, commands, arrays and matrices, data visualization, logical indexing, and programming scripts.
+              </p>
+
+              <div class="cert-meta-row">
+                <div>
+                  <span class="cm-label">Duration</span>
+                  <span class="cm-val">3 hrs 35 mins</span>
+                </div>
+                <div>
+                  <span class="cm-label">Completed</span>
+                  <span class="cm-val">December 20, 2026</span>
+                </div>
+              </div>
+
+              <div class="tag-row">
+                <span>MATLAB</span>
+                <span>Matrices &amp; Arrays</span>
+                <span>Data Plotting</span>
+                <span>Scripting</span>
+              </div>
+            </div>
+
+            <div class="cert-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-cert="matlab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <span>Preview Certificate</span>
+              </button>
+              <a href="certificates/matlab-onramp.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                <span>Open PDF</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACHIEVEMENTS SECTION ==================== -->
+    <section class="section section-compact" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 · Recognition</span>
+          <h2 class="section-title">Achievements</h2>
+        </div>
+
+        <div class="achievement-banner glass-card reveal">
+          <div class="trophy-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+              <path d="M4 22h16"></path>
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+            </svg>
+          </div>
+          <div class="achievement-content">
+            <span class="achievement-kicker">Winner · 1st Place</span>
+            <h3>First Prize — Project Expo</h3>
+            <p>
+              Awarded First Prize in the Project Expo organized by the <strong>Department of Science and Humanities</strong> at <strong>KPR Institute of Engineering and Technology (KPRIET)</strong> for developing <em>Biodegradable Plastic from Starch</em>.
+            </p>
+          </div>
+          <div class="achievement-stamp">
+            <span>#1</span>
+            <small>KPRIET</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 · Toolkit</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Languages, platforms, and tools I use to learn, design, and build.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">C++</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">JavaScript</span>
+            </div>
+            <p class="skill-note">Core problem solving, algorithmic logic, and interactive scripting.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <h3>Web &amp; Cloud Foundations</h3>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">HTML5</span>
+              <span class="skill-chip">CSS3</span>
+              <span class="skill-chip">AWS Cloud Basics</span>
+              <span class="skill-chip">MATLAB</span>
+            </div>
+            <p class="skill-note">Responsive static web apps, cloud essentials, and numerical computing basics.</p>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </span>
+              <h3>Tools &amp; Applications</h3>
+            </div>
+            <div class="skill-items">
+              <span class="skill-chip">Canva</span>
+              <span class="skill-chip">MS Office</span>
+              <span class="skill-chip">GitHub Pages</span>
+            </div>
+            <p class="skill-note">Presentations, documentation, visual design, and static site publishing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">06 · Academics</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">Academic journey leading into Computer Science and Engineering.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-marker marker-active" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="tl-head">
+                <span class="tl-period">2026 – 2030 · First Year</span>
+                <span class="tl-badge current">Currently Pursuing</span>
+              </div>
+              <h3>B.E. Computer Science and Engineering</h3>
+              <p class="tl-org">KPR Institute of Engineering and Technology, Coimbatore</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="tl-head">
+                <span class="tl-period">2026</span>
+                <span class="tl-badge score">89%</span>
+              </div>
+              <h3>Class XII (Higher Secondary)</h3>
+              <p class="tl-org">Vikas Vidyalaya, Matric. Hr. Sec. School</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="tl-head">
+                <span class="tl-period">2024</span>
+                <span class="tl-badge score">91%</span>
+              </div>
+              <h3>Class X (Secondary)</h3>
+              <p class="tl-org">Vikas Vidyalaya, Matric. Hr. Sec. School</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">07 · Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Open to learning opportunities, student collaborations, hackathons, and project feedback.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-tile glass-card">
+              <div class="ct-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="ct-body">
+                <span class="ct-label">Email</span>
+                <a href="mailto:26CS297@kpriet.ac.in" class="ct-value">26CS297@kpriet.ac.in</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="26CS297@kpriet.ac.in" aria-label="Copy email address" title="Copy email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-tile glass-card">
+              <div class="ct-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="ct-body">
+                <span class="ct-label">Phone</span>
+                <a href="tel:+919159152514" class="ct-value">+91 91591 52514</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+919159152514" aria-label="Copy phone number" title="Copy phone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <a href="https://github.com/RithishR77" target="_blank" rel="noopener noreferrer" class="contact-tile glass-card contact-tile-link">
+              <div class="ct-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path>
+                </svg>
+              </div>
+              <div class="ct-body">
+                <span class="ct-label">GitHub</span>
+                <span class="ct-value">github.com/RithishR77</span>
+              </div>
+              <span class="ct-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/rithish-r-7a178442b" target="_blank" rel="noopener noreferrer" class="contact-tile glass-card contact-tile-link">
+              <div class="ct-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+              </div>
+              <div class="ct-body">
+                <span class="ct-label">LinkedIn</span>
+                <span class="ct-value">linkedin.com/in/rithish-r-7a178442b</span>
+              </div>
+              <span class="ct-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="contact-tile glass-card">
+              <div class="ct-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="ct-body">
+                <span class="ct-label">Location</span>
+                <span class="ct-value">KPR Institute of Engineering &amp; Technology, Coimbatore</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Message Form (opens mail client) -->
+          <form id="contact-form" class="contact-form glass-card reveal">
+            <h3>Send a Quick Message</h3>
+            <p class="form-sub">Compose an email directly to <code>26CS297@kpriet.ac.in</code>.</p>
+
+            <div class="form-group">
+              <label for="msg-name">Your Name</label>
+              <input type="text" id="msg-name" name="name" placeholder="e.g., Alex" required />
+            </div>
+
+            <div class="form-group">
+              <label for="msg-subject">Subject</label>
+              <input type="text" id="msg-subject" name="subject" placeholder="Collaboration / Opportunity / Feedback" required />
+            </div>
+
+            <div class="form-group">
+              <label for="msg-body">Message</label>
+              <textarea id="msg-body" name="message" rows="4" placeholder="Hi Rithish, I came across your portfolio..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Open in Email App</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-monogram sm">RR</span>
+        <p>© 2026 <strong>Rithish R</strong> · Built with HTML, CSS &amp; JavaScript</p>
+      </div>
+      <div class="footer-links">
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <button type="button" class="footer-btn-link" data-open-resume>Resume</button>
+        <a href="#top" class="back-top" aria-label="Back to top">↑ Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL: PROJECT DETAILS ==================== -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel glass-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+      <div id="pm-content"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CERTIFICATE PREVIEW ==================== -->
+  <div id="cert-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="cm-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel modal-panel-wide glass-card">
+      <div class="modal-header-bar">
+        <div>
+          <span class="modal-kicker" id="cm-issuer">Issuer</span>
+          <h3 id="cm-title">Certificate Preview</h3>
+        </div>
+        <div class="modal-header-actions">
+          <a id="cm-download" href="#" download class="btn btn-outline btn-sm">Download PDF</a>
+          <button type="button" class="modal-close inline" data-close-modal aria-label="Close modal">✕</button>
+        </div>
+      </div>
+      <div class="pdf-frame-wrap">
+        <iframe id="cm-frame" src="about:blank" title="Certificate PDF preview"></iframe>
+      </div>
+      <p class="modal-fallback-note">
+        Can't see the inline preview on mobile? <a id="cm-open-tab" href="#" target="_blank" rel="noopener noreferrer">Open the PDF in a new tab ↗</a>.
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: RESUME PREVIEW ==================== -->
+  <div id="resume-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="rm-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel modal-panel-wide glass-card">
+      <div class="modal-header-bar">
+        <div>
+          <span class="modal-kicker">Curriculum Vitae</span>
+          <h3 id="rm-title">Rithish R — Resume</h3>
+        </div>
+        <div class="modal-header-actions">
+          <a href="assets/Rithish-R-Resume.jpg" download="Rithish-R-Resume.jpg" class="btn btn-primary btn-sm">Download</a>
+          <button type="button" class="modal-close inline" data-close-modal aria-label="Close modal">✕</button>
+        </div>
+      </div>
+      <div class="resume-preview-wrap">
+        <img src="assets/Rithish-R-Resume.jpg" alt="Resume of Rithish R, First-Year B.E. Computer Science and Engineering Student" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
